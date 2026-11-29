@@ -12,7 +12,7 @@ const birthdayConfig = {
     // ---------------------------------------------------------------
     recipientName: "Sayangku",           // Nama orang yang berulang tahun
     senderName: "Dari Seseorang yang Menyayangimu", // Nama pengirim / panggilanmu
-    birthdayDate: "28 November 2026",    // Tanggal ulang tahun
+    birthdayDate: "30 November 2026",    // Tanggal ulang tahun
     age: "Sweet Moments",               // Umur atau teks manis
 
     // ---------------------------------------------------------------
