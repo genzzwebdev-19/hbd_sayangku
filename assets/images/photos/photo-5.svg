@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="vintageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#30002f" />
+      <stop offset="50%" stop-color="#480047" />
+      <stop offset="100%" stop-color="#c90091" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#vintageBg)" />
+  <!-- Scattered polaroids on desk -->
+  <g transform="rotate(-10 250 250)">
+    <rect x="180" y="160" width="160" height="190" rx="6" fill="#fff3e8" filter="drop-shadow(0 10px 15px rgba(0,0,0,0.5))" />
+    <rect x="195" y="175" width="130" height="130" rx="4" fill="#ffd6eb" />
+    <!-- heart in polaroid -->
+    <path d="M 260 235 C 248 215 230 222 235 235 C 242 248 260 258 260 258 C 260 258 278 248 285 235 C 290 222 272 215 260 235 Z" fill="#f725b8" />
+  </g>
+  <g transform="rotate(12 360 280)">
+    <rect x="290" y="200" width="150" height="180" rx="6" fill="#fff3e8" filter="drop-shadow(0 10px 15px rgba(0,0,0,0.5))" />
+    <rect x="305" y="215" width="120" height="120" rx="4" fill="#f725b8" opacity="0.6" />
+    <!-- smile curve -->
+    <path d="M 345 285 Q 365 305 385 285" stroke="#fff3e8" stroke-width="4" stroke-linecap="round" fill="none" />
+  </g>
+  <!-- Vintage Camera -->
+  <g transform="translate(140, 360)">
+    <rect x="0" y="40" width="320" height="200" rx="28" fill="#fff3e8" />
+    <rect x="0" y="90" width="320" height="90" fill="#480047" />
+    <rect x="30" y="15" width="80" height="30" rx="8" fill="#ffd6eb" />
+    <circle cx="270" cy="65" r="14" fill="#f725b8" />
+    <!-- Big Lens -->
+    <circle cx="160" cy="135" r="68" fill="#30002f" stroke="#c90091" stroke-width="8" />
+    <circle cx="160" cy="135" r="48" fill="#180018" />
+    <circle cx="160" cy="135" r="28" fill="#f725b8" opacity="0.8" />
+    <circle cx="148" cy="122" r="8" fill="#ffffff" opacity="0.9" />
+  </g>
+  <text x="50%" y="650" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" fill="#ffd6eb" text-anchor="middle" letter-spacing="3" font-weight="600">PRESERVING EVERY SMILE</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="roseWrap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#30002f" />
+      <stop offset="40%" stop-color="#480047" />
+      <stop offset="100%" stop-color="#f725b8" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#roseWrap)" />
+  <!-- Bouquet Wrapping Paper -->
+  <polygon points="180,620 420,620 490,320 110,320" fill="#fff3e8" opacity="0.9" />
+  <polygon points="200,620 400,620 460,340 140,340" fill="#ffd6eb" opacity="0.6" />
+  <!-- Ribbon on Bouquet -->
+  <rect x="260" y="520" width="80" height="24" rx="10" fill="#c90091" />
+  <path d="M 260 532 C 220 540 210 590 230 630" fill="none" stroke="#c90091" stroke-width="8" stroke-linecap="round" />
+  <path d="M 340 532 C 380 540 390 590 370 630" fill="none" stroke="#c90091" stroke-width="8" stroke-linecap="round" />
+  <!-- Rose Blossom Cluster -->
+  <!-- Rose 1 (center) -->
+  <g transform="translate(300, 240)">
+    <circle cx="0" cy="0" r="45" fill="#f725b8" />
+    <path d="M -25 -10 A 30 30 0 0 1 25 -10 A 30 30 0 0 1 0 30 Z" fill="#c90091" />
+    <circle cx="0" cy="0" r="22" fill="#ffd6eb" />
+    <circle cx="0" cy="0" r="10" fill="#c90091" />
+  </g>
+  <!-- Rose 2 (left) -->
+  <g transform="translate(210, 260)">
+    <circle cx="0" cy="0" r="40" fill="#c90091" />
+    <circle cx="0" cy="0" r="24" fill="#ffd6eb" />
+    <circle cx="0" cy="0" r="12" fill="#f725b8" />
+  </g>
+  <!-- Rose 3 (right) -->
+  <g transform="translate(390, 270)">
+    <circle cx="0" cy="0" r="38" fill="#f725b8" />
+    <circle cx="0" cy="0" r="22" fill="#ffd6eb" />
+    <circle cx="0" cy="0" r="10" fill="#c90091" />
+  </g>
+  <!-- Rose 4 (top) -->
+  <g transform="translate(300, 160)">
+    <circle cx="0" cy="0" r="36" fill="#ffd6eb" />
+    <circle cx="0" cy="0" r="20" fill="#f725b8" />
+    <circle cx="0" cy="0" r="8" fill="#480047" />
+  </g>
+  <!-- Rose 5 (left top) -->
+  <g transform="translate(230, 190)">
+    <circle cx="0" cy="0" r="32" fill="#f725b8" />
+    <circle cx="0" cy="0" r="16" fill="#c90091" />
+  </g>
+  <!-- Rose 6 (right top) -->
+  <g transform="translate(370, 190)">
+    <circle cx="0" cy="0" r="32" fill="#ffd6eb" />
+    <circle cx="0" cy="0" r="16" fill="#f725b8" />
+  </g>
+  <!-- Leaves -->
+  <path d="M 160 280 Q 120 250 140 220 Q 180 230 160 280 Z" fill="#2d6a4f" />
+  <path d="M 440 290 Q 480 260 460 230 Q 420 240 440 290 Z" fill="#2d6a4f" />
+  <text x="50%" y="670" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" fill="#fff3e8" text-anchor="middle" letter-spacing="3" font-weight="600">FLOWERS FOR MY FAVORITE</text>
+</svg>

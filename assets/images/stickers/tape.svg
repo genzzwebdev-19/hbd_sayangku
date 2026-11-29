@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" width="100%" height="100%">
+  <!-- Washi Tape Strip with Torn Edges -->
+  <path d="M 5 6 
+           L 115 4 
+           L 117 12 L 114 18 L 118 24 L 113 30 L 116 36
+           L 4 38 
+           L 6 30 L 2 24 L 6 18 L 3 12 Z" 
+        fill="#ffd6eb" opacity="0.75" />
+  <!-- Pattern inside tape -->
+  <line x1="20" y1="4" x2="30" y2="38" stroke="#f725b8" stroke-width="2" opacity="0.3" />
+  <line x1="40" y1="4" x2="50" y2="38" stroke="#f725b8" stroke-width="2" opacity="0.3" />
+  <line x1="60" y1="4" x2="70" y2="38" stroke="#f725b8" stroke-width="2" opacity="0.3" />
+  <line x1="80" y1="4" x2="90" y2="38" stroke="#f725b8" stroke-width="2" opacity="0.3" />
+  <line x1="100" y1="4" x2="110" y2="38" stroke="#f725b8" stroke-width="2" opacity="0.3" />
+</svg>

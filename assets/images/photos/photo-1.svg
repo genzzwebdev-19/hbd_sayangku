@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#30002f" />
+      <stop offset="50%" stop-color="#c90091" />
+      <stop offset="100%" stop-color="#ffd6eb" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3e8" stop-opacity="0.9" />
+      <stop offset="40%" stop-color="#f725b8" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#30002f" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#skyGrad)" />
+  <circle cx="300" cy="280" r="140" fill="url(#sunGlow)" filter="url(#softGlow)" />
+  <!-- Crescent moon -->
+  <path d="M 270 200 A 70 70 0 0 0 350 330 A 60 60 0 0 1 270 200 Z" fill="#ffffff" opacity="0.85" filter="url(#softGlow)" />
+  <!-- Silhouettes of two people sitting under stars -->
+  <path d="M 0 520 Q 200 480 300 500 T 600 490 L 600 700 L 0 700 Z" fill="#20001f" />
+  <ellipse cx="280" cy="460" rx="14" ry="18" fill="#150015" />
+  <ellipse cx="320" cy="464" rx="13" ry="17" fill="#150015" />
+  <path d="M 260 480 Q 280 470 300 490 Q 320 472 340 484 L 350 530 L 250 530 Z" fill="#150015" />
+  <!-- Sparkles -->
+  <g fill="#ffffff" opacity="0.85">
+    <circle cx="120" cy="140" r="3" />
+    <circle cx="180" cy="90" r="2" />
+    <circle cx="450" cy="120" r="2.5" />
+    <circle cx="490" cy="220" r="3" />
+    <circle cx="100" cy="320" r="2" />
+    <circle cx="520" cy="380" r="2.5" />
+    <polygon points="380,80 383,88 391,91 383,94 380,102 377,94 369,91 377,88" fill="#fff3e8" />
+    <polygon points="160,220 162,226 168,228 162,230 160,236 158,230 152,228 158,226" fill="#ffd6eb" />
+  </g>
+  <text x="50%" y="640" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" fill="#ffd6eb" text-anchor="middle" letter-spacing="3" opacity="0.9">STARLIT NIGHT WITH YOU</text>
+</svg>

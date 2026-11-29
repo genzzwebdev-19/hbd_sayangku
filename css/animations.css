@@ -1,0 +1,178 @@
+/* ===================================================================
+   ✨ SPECIAL BIRTHDAY EXPERIENCE - ANIMATIONS & KEYFRAMES
+   =================================================================== */
+
+/* Floating ambient orbs */
+@keyframes floatOrb {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(60px, 40px) scale(1.12);
+  }
+  100% {
+    transform: translate(-40px, 60px) scale(0.95);
+  }
+}
+
+/* Gentle floating for envelope, gift box, cards */
+@keyframes floatSoft {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Wax seal heartbeat pulse */
+@keyframes pulseSeal {
+  0% {
+    transform: translateX(-50%) scale(1);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45), 0 0 15px rgba(247, 37, 184, 0.6);
+  }
+  50% {
+    transform: translateX(-50%) scale(1.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5), 0 0 28px rgba(247, 37, 184, 0.85);
+  }
+  100% {
+    transform: translateX(-50%) scale(1);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45), 0 0 15px rgba(247, 37, 184, 0.6);
+  }
+}
+
+/* Pulsing instruction text */
+@keyframes pulseText {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+    text-shadow: 0 0 10px rgba(255, 214, 235, 0.6);
+  }
+}
+
+/* Butterfly flutter */
+@keyframes flutterButterfly {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translate(15px, -15px) rotate(8deg) scale(0.95);
+  }
+  50% {
+    transform: translate(-10px, -25px) rotate(-6deg) scale(1.05);
+  }
+  75% {
+    transform: translate(12px, -10px) rotate(4deg) scale(1);
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+}
+
+/* Spinning Vinyl */
+@keyframes spinVinyl {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Equalizer sound bars */
+@keyframes soundBars {
+  0% {
+    height: 4px;
+  }
+  50% {
+    height: 24px;
+  }
+  100% {
+    height: 8px;
+  }
+}
+
+/* Gift Box Shaking Before Opening */
+@keyframes shakeBox {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(-6deg) scale(1.03);
+  }
+  40% {
+    transform: rotate(6deg) scale(1.03);
+  }
+  60% {
+    transform: rotate(-4deg) scale(1.05);
+  }
+  80% {
+    transform: rotate(4deg) scale(1.05);
+  }
+}
+
+.box-shake {
+  animation: shakeBox 0.7s ease-in-out !important;
+}
+
+/* Confetti Falling */
+@keyframes confettiFall {
+  0% {
+    transform: translateY(-20px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* Heart Float Burst */
+@keyframes floatHeartBurst {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--tx, 0px), var(--ty, -150px)) scale(var(--scale, 1.2));
+    opacity: 0;
+  }
+}
+
+/* Shimmer Glow */
+@keyframes shimmerGlow {
+  0% {
+    filter: drop-shadow(0 0 5px rgba(247, 37, 184, 0.4));
+  }
+  50% {
+    filter: drop-shadow(0 0 20px rgba(247, 37, 184, 0.9)) drop-shadow(0 0 35px rgba(255, 214, 235, 0.7));
+  }
+  100% {
+    filter: drop-shadow(0 0 5px rgba(247, 37, 184, 0.4));
+  }
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .ambient-orb,
+  .envelope-container,
+  .gift-box-container,
+  .decor-butterfly-1,
+  .decor-butterfly-2 {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="warmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#480047" />
+      <stop offset="60%" stop-color="#c90091" />
+      <stop offset="100%" stop-color="#fff3e8" />
+    </linearGradient>
+    <radialGradient id="roseGlow" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffd6eb" />
+      <stop offset="50%" stop-color="#f725b8" />
+      <stop offset="100%" stop-color="#480047" />
+    </radialGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#warmGrad)" />
+  <!-- Table cloth pattern -->
+  <rect x="50" y="260" width="500" height="340" rx="20" fill="#fff3e8" opacity="0.95" />
+  <!-- Coffee cup saucer & cup -->
+  <ellipse cx="280" cy="420" rx="110" ry="45" fill="#f0dcd0" stroke="#c90091" stroke-width="3" />
+  <ellipse cx="280" cy="385" rx="75" ry="30" fill="#ffffff" />
+  <ellipse cx="280" cy="385" rx="65" ry="24" fill="#60281b" />
+  <!-- Latte Art Heart -->
+  <path d="M 280 395 C 265 375 250 380 255 390 C 260 400 280 408 280 408 C 280 408 300 400 305 390 C 310 380 295 375 280 395 Z" fill="#fff3e8" />
+  <!-- Cup handle -->
+  <path d="M 350 375 C 380 380 380 405 348 410" fill="none" stroke="#e0cac0" stroke-width="12" stroke-linecap="round" />
+  <!-- Steam -->
+  <path d="M 270 340 Q 260 300 275 270 Q 285 240 270 210" fill="none" stroke="#fff3e8" stroke-width="3" stroke-linecap="round" opacity="0.75" />
+  <path d="M 295 330 Q 305 290 290 260 Q 280 230 295 200" fill="none" stroke="#ffd6eb" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+  <!-- Scattered Rose Petals -->
+  <path d="M 170 380 Q 150 360 170 350 Q 190 365 170 380 Z" fill="#f725b8" opacity="0.85" />
+  <path d="M 380 430 Q 400 415 385 400 Q 370 415 380 430 Z" fill="#c90091" opacity="0.85" />
+  <path d="M 340 450 Q 360 460 350 470 Q 330 460 340 450 Z" fill="#f725b8" opacity="0.7" />
+  <text x="50%" y="650" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" fill="#30002f" text-anchor="middle" letter-spacing="3" font-weight="600">COZY MORNING TOGETHER</text>
+</svg>

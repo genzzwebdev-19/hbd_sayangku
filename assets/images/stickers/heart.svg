@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Wax / Glossy Heart Sticker -->
+  <defs>
+    <radialGradient id="heartGlow" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffd6eb" />
+      <stop offset="40%" stop-color="#f725b8" />
+      <stop offset="100%" stop-color="#c90091" />
+    </radialGradient>
+  </defs>
+  <path d="M 50 24 C 40 8 18 12 18 34 C 18 55 45 74 50 82 C 55 74 82 55 82 34 C 82 12 60 8 50 24 Z" fill="url(#heartGlow)" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.3))" />
+  <!-- Gloss highlight -->
+  <path d="M 32 24 C 26 25 24 32 25 38 C 24 33 28 27 34 25 Z" fill="#ffffff" opacity="0.6" />
+</svg>

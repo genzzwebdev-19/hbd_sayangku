@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sunsetGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#480047" />
+      <stop offset="40%" stop-color="#c90091" />
+      <stop offset="70%" stop-color="#f725b8" />
+      <stop offset="100%" stop-color="#fff3e8" />
+    </linearGradient>
+    <radialGradient id="sunAura" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#fff3e8" stop-opacity="1" />
+      <stop offset="35%" stop-color="#f725b8" stop-opacity="0.8" />
+      <stop offset="80%" stop-color="#30002f" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#sunsetGrad)" />
+  <circle cx="300" cy="400" r="160" fill="url(#sunAura)" />
+  <!-- Mountain Silhouettes -->
+  <polygon points="0,550 180,420 340,550" fill="#30002f" opacity="0.6" />
+  <polygon points="260,550 420,440 600,550" fill="#20001f" opacity="0.75" />
+  <rect x="0" y="540" width="600" height="160" fill="#180018" />
+  <!-- Holding hands silhouette -->
+  <g fill="#0e000e">
+    <ellipse cx="250" cy="460" rx="14" ry="18" />
+    <path d="M 230 480 Q 250 470 270 480 L 285 545 L 215 545 Z" />
+    <ellipse cx="350" cy="465" rx="13" ry="17" />
+    <path d="M 330 482 Q 350 472 370 482 L 385 545 L 315 545 Z" />
+    <!-- Arms meeting in the middle holding hands -->
+    <path d="M 265 500 Q 295 515 300 515 Q 305 515 335 500" stroke="#0e000e" stroke-width="14" stroke-linecap="round" fill="none" />
+  </g>
+  <!-- Floating hearts -->
+  <path d="M 300 450 C 290 435 275 440 280 450 C 285 460 300 468 300 468 C 300 468 315 460 320 450 C 325 440 310 435 300 450 Z" fill="#fff3e8" opacity="0.9" />
+  <text x="50%" y="650" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" fill="#ffd6eb" text-anchor="middle" letter-spacing="3" font-weight="600">WALKING HAND IN HAND</text>
+</svg>

@@ -1,0 +1,213 @@
+/* ===================================================================
+   📱 SPECIAL BIRTHDAY EXPERIENCE - RESPONSIVE STYLESHEET
+   =================================================================== */
+
+/* Small Mobile Screens (max-width: 480px) */
+@media (max-width: 480px) {
+  .page-section {
+    padding: 1.5rem 0.85rem 5rem;
+  }
+
+  .section-script-title {
+    font-size: 2.5rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+
+  /* Envelope adjustments */
+  .envelope-container {
+    width: 280px;
+    height: 190px;
+  }
+
+  .envelope-flap {
+    border-left-width: 140px;
+    border-right-width: 140px;
+    border-top-width: 110px;
+  }
+
+  .envelope-pocket {
+    border-left-width: 140px;
+    border-right-width: 140px;
+    border-bottom-width: 105px;
+  }
+
+  .wax-seal {
+    top: 80px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .wax-seal-inner {
+    font-size: 1.2rem;
+  }
+
+  /* Scrapbook & Polaroids */
+  .scrapbook-board {
+    padding: 2rem 1rem;
+    border-radius: 20px;
+  }
+
+  .polaroid-card {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .polaroid-img-wrapper {
+    height: 220px;
+  }
+
+  .reveal-scrapbook-photos {
+    gap: 1.5rem;
+  }
+
+  /* Surprises Menu */
+  .surprises-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .surprise-menu-card {
+    padding: 1.8rem 1.2rem;
+  }
+
+  /* Journey Gallery */
+  .journey-scrapbook-grid {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  /* Letter */
+  .parchment-letter {
+    padding: 2.2rem 1.4rem;
+  }
+
+  .letter-heading {
+    font-size: 2.3rem;
+  }
+
+  .letter-body {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  /* Music Room */
+  .music-room-board {
+    padding: 2rem 1.2rem;
+  }
+
+  .turntable-wrapper {
+    width: 210px;
+    height: 210px;
+  }
+
+  .vinyl-disc {
+    width: 190px;
+    height: 190px;
+  }
+
+  .vinyl-label {
+    width: 75px;
+    height: 75px;
+  }
+
+  .tone-arm {
+    height: 105px;
+  }
+
+  .current-track-title {
+    font-size: 2rem;
+  }
+
+  .player-main-display {
+    gap: 1.8rem;
+  }
+
+  /* Mini player on mobile */
+  .mini-player-pill {
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .mini-title {
+    max-width: 90px;
+  }
+
+  /* Gift Box */
+  .gift-box-wrapper {
+    width: 200px;
+    height: 200px;
+  }
+
+  .gift-box-body {
+    left: 15px;
+    width: 170px;
+    height: 130px;
+  }
+
+  .gift-box-lid {
+    left: 5px;
+    width: 190px;
+    height: 40px;
+    top: 50px;
+  }
+
+  .final-card {
+    padding: 2.2rem 1.5rem;
+  }
+
+  .final-title {
+    font-size: 2.4rem;
+  }
+}
+
+/* Tablets (min-width: 481px and max-width: 900px) */
+@media (min-width: 481px) and (max-width: 900px) {
+  .surprises-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .journey-scrapbook-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .player-main-display {
+    flex-direction: column;
+    gap: 2rem;
+  }
+}
+
+/* Landscape Mode for Smartphones */
+@media (max-height: 520px) and (orientation: landscape) {
+  .page-section {
+    padding: 3.5rem 1rem 3rem;
+    justify-content: flex-start;
+  }
+
+  .envelope-container {
+    transform: scale(0.85);
+  }
+
+  .player-main-display {
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  .turntable-wrapper {
+    width: 180px;
+    height: 180px;
+  }
+
+  .vinyl-disc {
+    width: 165px;
+    height: 165px;
+  }
+
+  .vinyl-label {
+    width: 65px;
+    height: 65px;
+  }
+}
